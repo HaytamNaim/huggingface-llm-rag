@@ -1,0 +1,51 @@
+{
+  "in_scope": [
+    {
+      "question": "Which language do most data scientists code in?",
+      "expected_doc": 0
+    },
+    {
+      "question": "Where can I download ready-made NLP models?",
+      "expected_doc": 1
+    },
+    {
+      "question": "What is RAG and how does it work?",
+      "expected_doc": 2
+    },
+    {
+      "question": "How do I ship my app with all its dependencies isolated?",
+      "expected_doc": 3
+    },
+    {
+      "question": "Which tool handles real-time event streams?",
+      "expected_doc": 4
+    },
+    {
+      "question": "Why can transformers process a sequence in parallel?",
+      "expected_doc": 5
+    },
+    {
+      "question": "How can I adapt an existing model to my own data?",
+      "expected_doc": 6
+    },
+    {
+      "question": "How do I expose my model through a web API in Python?",
+      "expected_doc": 7
+    },
+    {
+      "question": "How was GPT-4 trained?",
+      "expected_doc": 8
+    },
+    {
+      "question": "How do teams monitor models once they are in production?",
+      "expected_doc": 9
+    }
+  ],
+  "off_topic": [
+    "What is the capital of Australia?",
+    "How do I bake sourdough bread?",
+    "Who won the 2018 football World Cup?",
+    "What is the best treatment for a cold?",
+    "How much does a train ticket to Marrakech cost?"
+  ]
+}

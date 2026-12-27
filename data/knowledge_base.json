@@ -1,0 +1,12 @@
+[
+  "Python is the most popular programming language for machine learning and data science.",
+  "HuggingFace provides thousands of pre-trained models for NLP, vision, and audio tasks.",
+  "RAG (Retrieval-Augmented Generation) combines document retrieval with language model generation for better accuracy.",
+  "Docker allows developers to package applications into isolated containers.",
+  "Apache Kafka is a distributed event streaming platform used for real-time data pipelines.",
+  "Transformers use self-attention mechanisms to process sequential data in parallel.",
+  "Fine-tuning a pre-trained model on a specific dataset improves task performance.",
+  "FastAPI is a modern Python framework for building high-performance REST APIs.",
+  "LLMs like GPT-4 are trained on massive text datasets using self-supervised learning.",
+  "MLOps refers to the practices of deploying, monitoring and maintaining ML models in production."
+]
