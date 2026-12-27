@@ -115,13 +115,6 @@ Extrait de la sortie du notebook :
 - Qwen2.5-0.5B est un très petit modèle : il peut reformuler de façon imprécise malgré les sources.
 - La base de documents et les questions sont en anglais.
 
-## 🔗 Pour aller plus loin
-
-- **LangChain** / **LlamaIndex** — orchestration de pipelines RAG avancés
-- **FAISS** / **Chroma** — bases vectorielles scalables
-- **Mistral** / **LLaMA** — LLM open-source
-- **FastAPI** — déploiement en production
-
 ## 📄 Licence
 
 Code distribué sous licence [MIT](LICENSE). Les modèles téléchargés gardent leurs propres licences.
